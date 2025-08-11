@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23727" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="DIH-WA-RO1">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23721"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--Reminder List View Controller-->
+        <scene sceneID="ZZl-p2-fHt">
+            <objects>
+                <collectionViewController id="CfN-Kp-Pc0" customClass="ReminderListViewController" customModule="RemainderApp1" customModuleProvider="target" sceneMemberID="viewController">
+                    <navigationItem key="navigationItem" id="zF4-Kr-41n"/>
+                </collectionViewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="cfj-BS-1MB" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="883.20610687022895" y="37.323943661971832"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="ME4-ma-GFx">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="DIH-WA-RO1" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="ybG-GJ-eq5">
+                        <rect key="frame" x="0.0" y="118" width="393" height="44"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <connections>
+                        <segue destination="CfN-Kp-Pc0" kind="relationship" relationship="rootViewController" id="z0p-Oe-BAn"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="2LF-vs-eel" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-43.511450381679388" y="37.323943661971832"/>
+        </scene>
+    </scenes>
+</document>
